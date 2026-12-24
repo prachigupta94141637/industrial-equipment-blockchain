@@ -1,0 +1,42 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+frontend/dist/
+build/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.priv
+
+# Fabric identities, wallets and certificates
+wallets/
+fabric-samples/test-network/organizations/
+fabric-samples/test-network/system-genesis-block/
+fabric-samples/test-network/channel-artifacts/
+fabric-samples/test-network/*.block
+fabric-samples/test-network/*.tar.gz
+
+# Logs and temporary files
+*.log
+logs/
+.DS_Store
+.vscode/
+.idea/
+
+# Downloaded Fabric binaries and sample repository
+/bin/
+/builders/
+/fabric-samples/
+
+# Accidental frontend temporary files
+/frontend/vite
+/frontend/frontend@0.0.0
